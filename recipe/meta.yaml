@@ -1,4 +1,4 @@
-{% set python_min = python_min|default("3.9") %}
+{% set python_min = python_min|default("3.12") %}
 {% set name = "hdpws" %}
 {% set version = "0.6.36" %}
 
@@ -23,7 +23,7 @@ requirements:
   run:
     - python >={{ python_min }}.*
     - python-dateutil >=2.8.0
-    - requests >=2.20
+    - httpx2 >=2.16.0
     - urllib3 >=1.26.14
     - defusedxml >=0.7.1
 
